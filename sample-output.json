@@ -1,0 +1,40 @@
+{
+ "name": "McMinn Law Firm",
+ "category": "Personal injury attorney",
+ "address": "502 W 14th St, Austin, TX 78701",
+ "phone": "512) 812-8918",
+ "website": "https://www.mcminnlaw.com/austin-personal-injury-lawyer/?utm_campaign=gmb&utm_medium=organic&utm_source=google",
+ "rating": 4.9,
+ "reviewsCount": 371,
+ "mapsUrl": "https://www.google.com/maps/place/McMinn+Law+Firm/data=!4m7!3m6!1s0x8644b574e6d48869:0xf3caac2e6671d03d!8m2!3d30.2775884!4d-97.7446788!16s%2Fg%2F1tcy98wb!19sChIJaYjU5nS1RIYRPdBxZi6syvM?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "featureId": "0x8644b574e6d48869:0xf3caac2e6671d03d",
+ "placeId": "ChIJaYjU5nS1RIYRPdBxZi6syvM",
+ "searchTerm": "law firm in Austin",
+ "contactFound": true,
+ "_contact": {
+  "website": "https://www.mcminnlaw.com/austin-personal-injury-lawyer/?utm_campaign=gmb&utm_medium=organic&utm_source=google",
+  "emails": [],
+  "phones": [
+   "+15124740222",
+   "+13854627630",
+   "5124740222",
+   "3854627630",
+   "787015124740222",
+   "20132014",
+   "20162019",
+   "20132021",
+   "841043854627630"
+  ],
+  "socialLinks": [
+   "https://www.facebook.com/McMinnLawFirmTX",
+   "https://www.linkedin.com/company/mcminn-law-firm-llp",
+   "https://www.youtube.com/@McMinnLawFirm_TexasUtah"
+  ],
+  "pagesFetched": [
+   "https://www.mcminnlaw.com/austin-personal-injury-lawyer/?utm_campaign=gmb&utm_medium=organic&utm_source=google",
+   "https://www.mcminnlaw.com/about-our-firm/",
+   "https://www.mcminnlaw.com/about-our-firm/our-team/",
+   "https://www.mcminnlaw.com/about-our-firm/our-team/jason-mcminn/"
+  ]
+ }
+}
