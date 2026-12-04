@@ -150,7 +150,7 @@ The email came from the firm's own site (homepage + `/about/` + `/contact-us/` f
 
 ## Support
 
-Questions, practice-area-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, practice-area-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
